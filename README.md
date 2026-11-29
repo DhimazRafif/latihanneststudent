@@ -1,3 +1,9 @@
+## Project Description
+Proyek ini merupakan implementasi fondasi backend menggunakan **NestJS** dengan arsitektur **MVC (Model-View-Controller)** untuk mengelola data mahasiswa (`students`). API ini mendukung operasi CRUD lengkap berbasis array, validasi input otomatis menggunakan `DTO` dan `ValidationPipe`, serta penanganan error `NotFoundException` ketika ID data tidak ditemukan.
+
+
+
+
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
